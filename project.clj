@@ -5,4 +5,5 @@
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :dependencies [[org.clojure/clojure "1.11.1"]]
   :repl-options {:init-ns aoc-2025.core
-                 :init (require '[aoc-2025.puzzles.day1 :as d1])})
+                 :init (do (require '[aoc-2025.puzzles.day1 :as d1])
+                           (require '[aoc-2025.puzzles.day2 :as d2]))})
